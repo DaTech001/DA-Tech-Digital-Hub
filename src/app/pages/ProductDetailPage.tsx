@@ -19,12 +19,12 @@ export function ProductDetailPage() {
       description:
         "A revolutionary, all-in-one School Management System that transforms traditional education institutions into efficient, data-driven powerhouses. Built for administrators, teachers, students, and parents alike.",
       challenge:
-        "Schools were drowning in spreadsheets, paper records, and manual processes — leading to endless administrative chaos, communication breakdowns, costly errors, and frustrated parents.",
+        "Schools were drowning in spreadsheets, paper records, and manual processes leading to endless administrative chaos, communication breakdowns, costly errors, and frustrated parents.",
       solution:
-        "We engineered a modern, role-based platform that automates every workflow, delivers real-time insights, and creates seamless collaboration — turning chaos into clarity and driving measurable academic excellence.",
+        "We engineered a modern, role-based platform that automates every workflow, delivers real-time insights, and creates seamless collaboration turning chaos into clarity and driving measurable academic excellence.",
       features: [
         { title: "Smart Dashboard", details: "Real-time role-based analytics, quick actions, and performance insights at a glance." },
-        { title: "Student Management", details: "Complete student lifecycle — profiles, enrollment, attendance, and progress tracking." },
+        { title: "Student Management", details: "Complete student lifecycle: profiles, enrollment, attendance, and progress tracking." },
         { title: "Automated Attendance", details: "Biometric & QR-powered tracking with instant parent notifications and reports." },
         { title: "Gradebook & Exams", details: "Digital grading, report card generation, and performance analytics." },
         { title: "Teacher & Staff Portal", details: "Manage assignments, schedules, payroll, and professional development." },
@@ -57,7 +57,7 @@ export function ProductDetailPage() {
         { title: "Seamless Booking Flow", details: "One-page checkout with guest favorites and maximum conversion optimization." },
         { title: "Secure Payments", details: "Multiple gateways with PCI-compliant, encrypted processing." },
         { title: "Stunning Room Listings", details: "High-resolution galleries, 360° views, dynamic pricing, and detailed amenities." },
-        { title: "Mobile Optimization", details: "Pixel-perfect experience on every device — built for travelers on the go." },
+        { title: "Mobile Optimization", details: "Pixel-perfect experience on every device, built for travelers on the go." },
         { title: "Guest Accounts", details: "Easy login, booking history, wishlists, and loyalty rewards." },
         { title: "Reviews & Ratings", details: "Verified guest feedback that builds instant trust and social proof." },
       ],
@@ -74,9 +74,9 @@ export function ProductDetailPage() {
       title: "Hotel Booking Management Webapp",
       image: hotelmanagement2,
       description:
-        "The ultimate command center for hotel owners and managers — a powerful, real-time management system that puts complete control of operations, revenue, and guest experience in your hands.",
+        "The ultimate command center for hotel owners and managers. A powerful, real-time management system that puts complete control of operations, revenue, and guest experience in your hands.",
       challenge:
-        "Hotel managers were juggling multiple tools, manual spreadsheets, constant overbooking risks, delayed reporting, and no visibility into live performance — costing time, money, and reputation.",
+        "Hotel managers were juggling multiple tools, manual spreadsheets, constant overbooking risks, delayed reporting, and no visibility into live performance, costing time, money, and reputation.",
       solution:
         "We built an enterprise-grade management dashboard that automates operations, delivers live insights, prevents revenue leaks, and scales effortlessly as your property grows.",
       features: [
@@ -102,19 +102,19 @@ export function ProductDetailPage() {
       title: "E-commerce Marketplace with Secure Escrow",
       image: ecommerce2,
       description:
-        "A trust-first e-commerce powerhouse featuring built-in escrow protection — the safest way for buyers and sellers to transact online while eliminating fraud and chargeback nightmares.",
+        "A trust-first e-commerce powerhouse featuring built-in escrow protection, the safest way for buyers and sellers to transact online while eliminating fraud and chargeback nightmares.",
       challenge:
-        "Buyers feared scams and lost money, sellers dreaded chargebacks, and marketplaces lost sales because customers didn’t trust the platform enough to complete purchases.",
+        "Buyers feared scams and lost money, sellers dreaded chargebacks, and marketplaces lost sales because customers didn't trust the platform enough to complete purchases.",
       solution:
         "We engineered a complete escrow-powered marketplace where funds are securely held until delivery is confirmed. Admin mediation ensures fairness, building unbreakable buyer confidence and skyrocketing conversions.",
       features: [
         { title: "Smart Product Catalog", details: "Advanced search, AI recommendations, filters, and lightning-fast loading." },
         { title: "Seamless Cart & Checkout", details: "One-click buying with multiple payment options and guest checkout." },
-        { title: "Escrow Payment System", details: "Funds held safely until buyer confirms receipt — 100% buyer & seller protection." },
+        { title: "Escrow Payment System", details: "Funds held safely until buyer confirms receipt. 100% buyer & seller protection." },
         { title: "Admin Dispute Resolution", details: "Full mediation portal with evidence upload, timelines, and fair resolution." },
         { title: "Seller Dashboard", details: "Manage listings, orders, analytics, payouts, and performance metrics." },
         { title: "Buyer Protection Center", details: "Live order tracking, refund guarantees, and verified seller badges." },
-        { title: "Verified Reviews", details: "Reviews unlocked only after escrow release — authentic social proof." },
+        { title: "Verified Reviews", details: "Reviews unlocked only after escrow release. Authentic social proof." },
         { title: "Order Automation", details: "Real-time status updates, automated emails, and shipping integrations." },
       ],
       results: [
@@ -258,7 +258,7 @@ export function ProductDetailPage() {
           </h2>
 
           <p className="text-lg text-muted-foreground mb-10">
-            Let’s turn your idea into a high-performing product that drives real results.
+            Let's turn your idea into a high-performing product that drives real results.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

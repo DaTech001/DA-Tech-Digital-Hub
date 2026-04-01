@@ -29,6 +29,12 @@ const LinkedinIcon = () => (
   </svg>
 );
 
+const TikTokIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
+    <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z" />
+  </svg>
+);
+
 export function Layout() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
@@ -37,7 +43,7 @@ export function Layout() {
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    { name: "Portfolio", path: "/product" },
+    { name: "Product", path: "/product" },
     { name: "Project", path: "/project" },
     { name: "Order", path: "/order" },
     { name: "Contact", path: "/contact" },
@@ -48,6 +54,7 @@ export function Layout() {
     { icon: <InstagramIcon />, href: "#", label: "Instagram" },
     { icon: <FacebookIcon />, href: "#", label: "Facebook" },
     { icon: <LinkedinIcon />, href: "#", label: "LinkedIn" },
+    { icon: <TikTokIcon />, href: "#", label: "TikTok" },
   ];
 
   const isActive = (path: string) => {
@@ -217,7 +224,16 @@ export function Layout() {
             <div>
               <h3 className="font-semibold mb-4">Contact</h3>
               <ul className="space-y-2 text-muted-foreground">
-                <li>WhatsApp: +2349137026585</li>
+                <li>
+                  <a
+                    href="https://wa.me/2349137026585"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-primary transition-colors"
+                  >
+                    WhatsApp: +2349137026585
+                  </a>
+                </li>
                 <li>Email: info@datech.com</li>
                 <li>Available 24/7</li>
               </ul>

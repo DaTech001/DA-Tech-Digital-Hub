@@ -1,5 +1,3 @@
-import { Github } from "lucide-react";
-
 const TwitterX = () => (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
@@ -24,6 +22,12 @@ const LinkedinIcon = () => (
   </svg>
 );
 
+const TikTokIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
+    <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z" />
+  </svg>
+);
+
 const teamMembers = [
   {
     id: 1,
@@ -36,6 +40,7 @@ const teamMembers = [
       instagram: "#",
       facebook: "#",
       linkedin: "#",
+      tiktok: "#",
     },
   },
   {
@@ -49,6 +54,7 @@ const teamMembers = [
       instagram: "#",
       facebook: "#",
       linkedin: "#",
+      tiktok: "#",
     },
   },
   {
@@ -62,6 +68,7 @@ const teamMembers = [
       instagram: "#",
       facebook: "#",
       linkedin: "#",
+      tiktok: "#",
     },
   },
   {
@@ -75,6 +82,7 @@ const teamMembers = [
       instagram: "#",
       facebook: "#",
       linkedin: "#",
+      tiktok: "#",
     },
   },
 ];
@@ -129,7 +137,7 @@ export function TeamPage() {
                   <p className="text-sm text-muted-foreground leading-relaxed mb-4">{member.bio}</p>
 
                   {/* Social Links */}
-                  <div className="flex items-center space-x-2">
+                  <div className="flex items-center flex-wrap gap-1">
                     {member.social.x && (
                       <a href={member.social.x} target="_blank" rel="noopener noreferrer"
                         className="p-2 rounded-lg text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors">
@@ -152,6 +160,12 @@ export function TeamPage() {
                       <a href={member.social.linkedin} target="_blank" rel="noopener noreferrer"
                         className="p-2 rounded-lg text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors">
                         <LinkedinIcon />
+                      </a>
+                    )}
+                    {member.social.tiktok && (
+                      <a href={member.social.tiktok} target="_blank" rel="noopener noreferrer"
+                        className="p-2 rounded-lg text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors">
+                        <TikTokIcon />
                       </a>
                     )}
                   </div>

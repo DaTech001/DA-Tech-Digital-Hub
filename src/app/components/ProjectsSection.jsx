@@ -250,7 +250,7 @@ const ProjectsSection = () => {
   return (
     <section className="py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-4xl font-bold text-center mb-8">Product/Projects</h2>
+        <h2 className="text-4xl font-bold text-center mb-8">Portfolio/Projects</h2>
         <p className="text-lg text-center  mb-12">
           Explore my projects with a 3D swipe effect, then dive into the details below.
         </p>
