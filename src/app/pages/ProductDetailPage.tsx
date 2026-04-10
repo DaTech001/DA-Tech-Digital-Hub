@@ -1,4 +1,4 @@
-import { useParams, Link } from "react-router";
+import { useParams, Link, useEffect } from "react-router";
 import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Card, CardContent } from "../components/ui/card";
@@ -9,6 +9,9 @@ import hotelmanagement2 from "../../assets/Images/hotelmanagement2.jpg";
 import ecommerce2 from "../../assets/Images/ecommerce2.png";
 
 export function ProductDetailPage() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Product Details";
+  }, []);
   const { projectId } = useParams();
 
   const projectsData: Record<string, any> = {

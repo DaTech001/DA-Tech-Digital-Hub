@@ -87,7 +87,12 @@ const teamMembers = [
   },
 ];
 
+import { useEffect } from "react";
+
 export function TeamPage() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Our Team";
+  }, []);
   return (
     <div>
       {/* Hero Section */}

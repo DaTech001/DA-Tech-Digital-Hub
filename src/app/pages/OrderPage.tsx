@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useLocation } from "react-router";
 import { MessageCircle, Upload, CheckCircle2 } from "lucide-react";
 import { Button } from "../components/ui/button";
@@ -10,6 +10,9 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from ".
 import { RadioGroup, RadioGroupItem } from "../components/ui/radio-group";
 
 export function OrderPage() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Place Order";
+  }, []);
   const location = useLocation();
   const preSelectedService = (location.state as { selectedService?: string })?.selectedService || "";
   const [selectedService, setSelectedService] = useState(preSelectedService);

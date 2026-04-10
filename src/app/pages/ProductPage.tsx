@@ -7,9 +7,13 @@ import smsImage from "../../assets/Images/sms.jpg";
 import hotelBookingImage from "../../assets/Images/hotelbooking.jpg";
 import hotelmanagement from "../../assets/Images/hotelmanagement.jpg";
 import ecommerce from "../../assets/Images/ecommerce.png";
+import { useEffect } from "react";
 
 
 export function ProductPage() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Our Products";
+  }, []);
   const projects = [
     {
       id: "1",

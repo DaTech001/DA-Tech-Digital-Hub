@@ -1,8 +1,12 @@
 import { Link } from "react-router";
 import { Home, ArrowLeft } from "lucide-react";
 import { Button } from "../components/ui/button";
+import { useEffect } from "react";
 
 export function NotFound() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Page Not Found";
+  }, []);
   return (
     <div className="min-h-[80vh] flex items-center justify-center px-4">
       <div className="text-center max-w-2xl">

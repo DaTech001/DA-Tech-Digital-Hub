@@ -4,8 +4,12 @@ import { Card, CardContent } from "../components/ui/card";
 import { Input } from "../components/ui/input";
 import { Label } from "../components/ui/label";
 import { Textarea } from "../components/ui/textarea";
+import { useEffect } from "react";
 
 export function ContactPage() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Contact Us";
+  }, []);
   const handleWhatsAppContact = () => {
     const whatsappNumber = "2349137026585"; // Replace with actual number
     const message = "Hello DA-Tech Digital Hub, I would like to inquire about your services.";
@@ -169,7 +173,7 @@ export function ContactPage() {
                 {/* Google Map Embed */}
                 <div className="h-[400px] lg:h-[500px]">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.5891234567890!2d3.3792057!3d6.5243793!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMzEnMjcuOCJOIDPCsDIyJzQ1LjEiRQ!5e0!3m2!1sen!2sng!4v1234567890123"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3939.774!2d7.476592!3d9.0727858!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0afc28b2855d%3A0x2675f7488fd258c2!2zOcKwMDQnMzUuMCJOIDfCsDI4JzIzLjciRQ!5e0!3m2!1sen!2sng!4v1713123456789"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
@@ -186,18 +190,26 @@ export function ContactPage() {
                     <div className="flex items-start space-x-4">
                       <MapPin className="w-8 h-8 text-primary flex-shrink-0" />
                       <div>
-                        <h3 className="text-2xl font-bold mb-2">Our Location</h3>
-                        <p className="text-muted-foreground mb-2">
-                          123 Digital Avenue, Tech District
-                        </p>
-                        <p className="text-muted-foreground mb-4">
-                          Lagos, Nigeria
-                        </p>
-                        <p className="text-sm text-muted-foreground">
-                          We're located in the heart of the city, easily accessible by public transport.
-                          However, you can enjoy our services online without visiting us!
+                        <h3 className="text-2xl font-bold mb-2">Our Locations</h3>
+                        <div className="space-y-4">
+                          <div>
+                            <p className="font-semibold text-foreground mb-1">Address 1:</p>
+                            <p className="text-muted-foreground">
+                              Block D Estate, J Close Gwarimpa, FCT-Abuja.
+                            </p>
+                          </div>
+                          <div>
+                            <p className="font-semibold text-foreground mb-1">Address 2:</p>
+                            <p className="text-muted-foreground">
+                              Ploy Plaza Shop B2, Adetokunbo Ademola Cres, Wuse II FCT-Abuja.
+                            </p>
+                          </div>
+                        </div>
+                        <p className="text-sm text-muted-foreground mt-4">
+                          We're located in the heart of Abuja, easily accessible. However, you can enjoy our services online without visiting us!
                         </p>
                       </div>
+                    </div>
                     </div>
 
                     <div className="pt-6 border-t border-border">
