@@ -1,4 +1,5 @@
-import { useParams, Link, useEffect } from "react-router";
+import { useParams, Link } from "react-router";
+import { useEffect } from "react";
 import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Card, CardContent } from "../components/ui/card";

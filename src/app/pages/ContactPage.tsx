@@ -210,14 +210,13 @@ export function ContactPage() {
                         </p>
                       </div>
                     </div>
-                    </div>
 
                     <div className="pt-6 border-t border-border">
                       <h4 className="font-semibold mb-3">Prefer Online Service?</h4>
                       <p className="text-sm text-muted-foreground mb-4">
                         No need to visit! Order from the comfort of your home or office.
                       </p>
-                      <Button 
+                      <Button
                         onClick={handleWhatsAppContact}
                         className="bg-green-600 hover:bg-green-700 text-white"
                       >
