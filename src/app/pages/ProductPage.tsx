@@ -7,9 +7,13 @@ import smsImage from "../../assets/Images/sms.jpg";
 import hotelBookingImage from "../../assets/Images/hotelbooking.jpg";
 import hotelmanagement from "../../assets/Images/hotelmanagement.jpg";
 import ecommerce from "../../assets/Images/ecommerce.png";
+import { useEffect } from "react";
 
 
 export function ProductPage() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Our Products";
+  }, []);
   const projects = [
     {
       id: "1",
@@ -46,7 +50,7 @@ export function ProductPage() {
       <section className="relative overflow-hidden py-20 bg-gradient-to-br from-primary/10 via-transparent to-accent/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6">
-            Our Portfolio
+            Our Product
           </h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Explore our collection of successful projects. From web applications to complete

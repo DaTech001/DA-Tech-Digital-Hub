@@ -17,8 +17,12 @@ import {
 } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "../components/ui/card";
+import { useEffect } from "react";
 
 export function ServicesPage() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Services";
+  }, []);
   const services = [
     {
       icon: Printer,

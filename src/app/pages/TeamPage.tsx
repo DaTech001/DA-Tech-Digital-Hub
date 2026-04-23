@@ -31,8 +31,8 @@ const TikTokIcon = () => (
 const teamMembers = [
   {
     id: 1,
-    name: "Team Member Name",
-    role: "Founder & CEO",
+    name: "David Ayodele",
+    role: "Founder & Team Lead",
     bio: "A passionate digital professional with years of experience delivering top-quality digital solutions. Leads the vision and strategy of DA-Tech Digital Hub.",
     avatar: null,
     social: {
@@ -45,9 +45,9 @@ const teamMembers = [
   },
   {
     id: 2,
-    name: "Team Member Name",
-    role: "Lead Web Developer",
-    bio: "Expert in building responsive, high-performance websites and web applications. Brings technical excellence to every project.",
+    name: "Deborah Ajagun", 
+    role: "Digital Specialist & Creative Strategist",
+    bio: "Combines creative thinking with digital insight to generate innovative ideas, support team execution, and contribute to impactful project outcomes.",
     avatar: null,
     social: {
       x: "#",
@@ -59,9 +59,9 @@ const teamMembers = [
   },
   {
     id: 3,
-    name: "Team Member Name",
-    role: "Graphic Designer",
-    bio: "Creative designer with a sharp eye for branding, visual identity, and stunning graphics that make businesses stand out.",
+    name: "Ayobami Sholanke",
+    role: "UI/UX Designer",
+    bio: "Designs intuitive and engaging user experiences by creating user-centered interfaces, wireframes, and prototypes that enhance usability and deliver seamless digital interactions.",
     avatar: null,
     social: {
       x: "#",
@@ -73,9 +73,9 @@ const teamMembers = [
   },
   {
     id: 4,
-    name: "Team Member Name",
-    role: "Digital Marketing Specialist",
-    bio: "Drives online growth through strategic social media campaigns, ads management, and brand storytelling across all platforms.",
+    name: "Mayor Bayo",
+    role: "Junior Developer",
+    bio: "Supports the development and maintenance of web applications by writing clean code, fixing bugs, and collaborating with the team to build efficient and scalable solutions",
     avatar: null,
     social: {
       x: "#",
@@ -87,7 +87,12 @@ const teamMembers = [
   },
 ];
 
+import { useEffect } from "react";
+
 export function TeamPage() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Our Team";
+  }, []);
   return (
     <div>
       {/* Hero Section */}

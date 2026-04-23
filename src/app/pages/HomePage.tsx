@@ -12,8 +12,12 @@ import {
 import { Button } from "../components/ui/button";
 import { Card, CardContent } from "../components/ui/card";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { useEffect } from "react";
 
 export function HomePage() {
+  useEffect(() => {
+    document.title = "DA-Tech Digital Hub - Home";
+  }, []);
   const features = [
     {
       icon: Printer,

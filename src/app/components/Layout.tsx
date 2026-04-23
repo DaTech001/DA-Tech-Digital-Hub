@@ -71,7 +71,7 @@ export function Layout() {
             {/* Logo */}
             <Link to="/" className="flex items-center space-x-3">
               <img src={logo} alt="DA-Tech Logo" className="h-10 w-auto" />
-              <span className="text-xl font-bold text-foreground">
+              <span className="hidden md:block text-xl font-bold text-foreground">
                 DA-Tech Digital Hub
               </span>
             </Link>
