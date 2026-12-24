@@ -3,6 +3,7 @@ import {
   Printer, 
   FileText, 
   Palette, 
+  PenTool,
   Globe, 
   FileCheck, 
   Users,
@@ -75,6 +76,19 @@ export function ServicesPage() {
         "SEO optimization"
       ],
       color: "from-orange-500 to-red-500"
+    },
+    {
+      icon: PenTool,
+      title: "UI/UX Design",
+      description: "User-friendly interface and experience design for websites and mobile apps, from first idea to clickable prototype.",
+      features: [
+        "Website & mobile app UI design",
+        "Wireframes & user flows",
+        "Interactive prototypes",
+        "Website & app redesigns",
+        "Design files ready for developers"
+      ],
+      color: "from-fuchsia-500 to-purple-500"
     },
     {
       icon: FileCheck,
