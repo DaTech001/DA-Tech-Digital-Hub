@@ -37,6 +37,7 @@ export function OrderPage() {
     "Typing Services",
     "Graphic Design",
     "Website Development",
+    "UI/UX Design",
     "Online Registrations",
     "Document Services",
     "Social Media Management",
